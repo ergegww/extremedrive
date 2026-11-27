@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Extreme Drive 개인정보처리방침 / Extreme Drive Privacy Policy</title>
+<style>
+  body{max-width:780px;margin:0 auto;padding:24px 16px 48px;font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",Arial,sans-serif;line-height:1.7;color:#1b2a3a}
+  h1{font-size:24px;border-bottom:3px solid #1a5276;padding-bottom:8px}
+  h2{font-size:18px;margin-top:30px;color:#1a5276}
+  table{border-collapse:collapse;width:100%;font-size:14px}
+  th,td{border:1px solid #b9c7d6;padding:8px;text-align:left;vertical-align:top}
+  th{background:#eaf3fa}
+  .lang{margin:28px 0;padding:10px 14px;background:#eef5fa;border-radius:8px}
+  .contact{background:#fff6e8;border-left:4px solid #e8a33d;padding:10px 14px;border-radius:4px}
+  a{color:#1a5276}
+</style>
+</head>
+<body>
+<h1>Extreme Drive 개인정보처리방침</h1>
+
+<p>MewgicPixel(이하 “개발자”)은 차선을 바꾸며 장애물을 피하는 게임 “Extreme Drive”(이하 “앱”, 패키지명 <code>com.mewgicpixel.extremedrive</code>)를 제공합니다. 이 방침은 앱에서 처리하는 정보와 그 이용 방법을 설명합니다.</p>
+
+<div class="lang"><b>요약:</b> 앱에는 구글 로그인이나 회원가입이 없습니다. 랭킹은 닉네임만 입력하는 <b>게스트 방식</b>으로 Firebase에 저장되며, 게임 진행 정보와 광고 동의 여부는 이용자 기기에만 저장됩니다.</div>
+
+<h2>1. 처리하는 정보와 목적</h2>
+<table>
+  <tr><th>정보</th><th>목적</th><th>저장 위치</th></tr>
+  <tr><td>게임 진행 데이터(점수, 코인, 선택한 차 스킨, 효과음·배경음악 설정, 언어, 튜토리얼 완료 여부)</td><td>게임 진행 저장 및 복원</td><td>이용자 기기 내부 저장소(localStorage)</td></tr>
+  <tr><td>광고 수집·이용 동의 여부</td><td>동의 상태 기억 및 광고 제공 여부 결정</td><td>이용자 기기 내부 저장소(localStorage)</td></tr>
+  <tr><td>게스트 닉네임, 점수, 플레이 시간, 등록 시각</td><td>글로벌 게스트 랭킹 저장 및 표시</td><td>Firebase Realtime Database(프로젝트: jamojamo-7260c, 경로: extremedrive_rankings)</td></tr>
+  <tr><td>광고 제공 및 효과 측정에 필요한 정보(예: 광고 식별자, IP 주소, 앱 사용 정보)</td><td>광고 제공, 부정 트래픽 방지, 광고 성과 측정</td><td>Google AdMob(광고 서비스 제공자)</td></tr>
+</table>
+<p>앱은 구글 계정으로 로그인하지 않으며, 이메일·전화번호·이름 등 이용자를 직접 식별하는 정보를 요청하거나 서버에 저장하지 않습니다. 랭킹에 사용하는 닉네임은 이용자가 직접 입력하며, 실제 신원과 연결되지 않습니다. 문의처의 전화번호와 이메일은 문의 수신용으로만 사용됩니다.</p>
+
+<h2>2. 게스트 랭킹 (Firebase)</h2>
+<p>게임이 끝나면 원하는 닉네임을 입력해 기록을 등록할 수 있습니다. 이때 Firebase Realtime Database의 <b>extremedrive_rankings</b> 경로에 닉네임, 점수, 플레이 시간, 등록 시각만 저장됩니다. 구글 계정이나 비밀번호는 사용하지 않습니다. 코인·스킨·설정 같은 게임 진행 정보는 서버로 전송되지 않고 기기에만 남습니다.</p>
+
+<h2>3. 광고 및 제3자 서비스 (Google AdMob)</h2>
+<p>앱은 Google의 광고 서비스인 <b>AdMob</b>을 사용합니다. 첫 실행 시 광고 수집·이용에 대한 동의를 받으며, 동의 여부는 기기에 저장됩니다. 광고는 <b>일반 전면 광고</b>(게임오버 등 자동 노출, 보상 없음)와 <b>보상형 광고</b>(이용자가 선택해 시청하고 게임 내 보상 지급)가 있을 수 있습니다. 보상형 광고는 선택 사항이며, 광고를 보지 않아도 게임의 기본 이용은 가능합니다.</p>
+<p>AdMob 및 Google은 광고를 제공하고 효과를 측정하기 위해 기기 식별자(예: Android Advertising ID), IP 주소, 앱 활동 정보 등을 처리할 수 있습니다. 자세한 내용은 <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google 개인정보처리방침</a>을 참고해 주세요. 이용자는 기기 설정에서 광고 맞춤설정을 변경하거나 광고 식별자를 재설정할 수 있습니다.</p>
+
+<h2>4. 기기 안에 저장되는 정보</h2>
+<p>게임 설정, 진행 상태, 광고 동의 여부는 이용자 기기의 로컬 저장소에 저장되어 다음 실행 때에도 유지됩니다. 기기 설정에서 앱 데이터를 삭제하거나 앱을 제거하면 이 정보도 함께 삭제됩니다.</p>
+
+<h2>5. 제3자 제공</h2>
+<p>개발자는 이용자의 개인정보를 판매하거나 임대하지 않습니다. 광고 제공에 필요한 정보는 위 3항에서 설명한 대로 Google AdMob에서 처리하며, 랭킹 정보는 위 2항에서 설명한 대로 Firebase에 저장됩니다. 그 외 목적으로 이용자 정보를 제3자에게 제공하지 않습니다.</p>
+
+<h2>6. 보관 및 삭제</h2>
+<p>기기에 저장된 정보는 앱 데이터 삭제 또는 앱 제거로 삭제할 수 있습니다. 게스트 랭킹 기록의 삭제를 원하시면 아래 문의처로 연락해 주세요. 광고 관련 데이터의 보관 및 삭제는 Google의 정책에 따릅니다.</p>
+
+<h2>7. 아동의 개인정보</h2>
+<p>앱은 만 14세 미만(또는 거주 국가·지역에서 정한 최소 연령 미만) 아동을 주된 대상으로 하지 않으며, 아동의 개인정보를 고의로 수집하지 않습니다.</p>
+
+<h2>8. 이용자의 권리</h2>
+<p>앱은 로그인 없이 이용할 수 있습니다. 기기 설정에서 광고 맞춤설정을 조정하거나 앱 데이터를 삭제하거나 앱을 제거할 수 있습니다. 게스트 랭킹 기록 삭제를 포함한 개인정보 관련 문의는 아래 연락처로 보내주세요.</p>
+
+<h2>9. 방침의 변경</h2>
+<p>방침이 변경되면 이 페이지를 업데이트하고 최종 수정일을 변경합니다.</p>
+
+<h2>10. 문의처 및 개인정보 보호책임자</h2>
+<div class="contact"><ul>
+  <li>개발자(개인정보 보호책임자): MewgicPixel</li>
+  <li>연락처: 010-2947-5602</li>
+  <li>이메일: junstar508@gmail.com</li>
+</ul></div>
+<p>시행일: 2026년 11월 21일 / 최종 수정일: 2026년 11월 27일</p>
+
+<hr>
+<div class="lang"><h1>Extreme Drive Privacy Policy</h1><p>Effective date: November 21, 2026 · Last updated: November 27, 2026</p></div>
+<p>MewgicPixel (“Developer”) provides the game “Extreme Drive” (“App”, package name <code>com.mewgicpixel.extremedrive</code>). This policy explains what information the App processes and how it is used.</p>
+
+<div class="lang"><b>Summary:</b> The App has no Google sign-in or registration. Rankings are stored as <b>guest entries</b> using only a nickname you type. Game progress and your ad consent choice stay on your device.</div>
+
+<h2>1. Information We Process and Why</h2>
+<table>
+  <tr><th>Information</th><th>Purpose</th><th>Storage</th></tr>
+  <tr><td>Game progress (score, coins, selected car skin, sound and music settings, language, tutorial completion)</td><td>Saving and restoring your progress</td><td>Your device (localStorage)</td></tr>
+  <tr><td>Your choice about ad data collection and use</td><td>Remembering your consent and deciding whether to show ads</td><td>Your device (localStorage)</td></tr>
+  <tr><td>Guest nickname, score, play time, timestamp</td><td>Guest leaderboard</td><td>Firebase Realtime Database (project: jamojamo-7260c, path: extremedrive_rankings)</td></tr>
+  <tr><td>Information needed to deliver and measure ads (e.g. advertising identifier, IP address, app activity)</td><td>Ad delivery, invalid traffic prevention, ad performance measurement</td><td>Google AdMob</td></tr>
+</table>
+<p>The App does not sign you in with a Google account and does not ask for or store information that directly identifies you, such as an email address, phone number, or real name. The leaderboard nickname is entered by you and is not linked to your real identity. The contact phone number and email below are used only to receive inquiries.</p>
+
+<h2>2. Guest Leaderboard (Firebase)</h2>
+<p>When a run ends, you may enter a nickname to submit your score. Only the nickname, score, play time, and timestamp are saved under <b>extremedrive_rankings</b> in Firebase Realtime Database. No Google account or password is used. Coins, skins, and settings never leave your device.</p>
+
+<h2>3. Ads and Third-Party Services (Google AdMob)</h2>
+<p>The App uses Google’s advertising service, <b>AdMob</b>. On first launch, we ask for your consent to collect and use data for ads, and store your choice on your device. Ads may include <b>interstitial ads</b> (shown automatically, e.g. after game over, with no reward) and <b>rewarded ads</b> (which you choose to watch in exchange for an in-game reward). Rewarded ads are optional, and the core game is fully playable without watching ads.</p>
+<p>AdMob and Google may process device identifiers (such as the Android Advertising ID), IP addresses, and app activity information to deliver ads and measure their effectiveness. Please see the <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a> for details. You can change ad personalization or reset your advertising identifier in your device settings.</p>
+
+<h2>4. Information Stored on Your Device</h2>
+<p>Game settings, progress, and your ad consent choice are stored locally on your device so they persist between sessions. You can delete them by clearing the App’s data or uninstalling the App.</p>
+
+<h2>5. Third-Party Disclosure</h2>
+<p>The Developer does not sell or rent your personal information. Information needed for advertising is handled by Google AdMob as described above, and ranking information is stored in Firebase as described in section 2. We do not provide your information to third parties for any other purpose.</p>
+
+<h2>6. Retention and Deletion</h2>
+<p>Information stored on your device can be removed by clearing the App’s data or uninstalling the App. If you would like your guest leaderboard record deleted, please contact us below. Ad-related data is retained according to Google’s policies.</p>
+
+<h2>7. Children’s Privacy</h2>
+<p>The App is not primarily directed to children under 14 (or the minimum age required in your country or region), and we do not knowingly collect children’s personal information.</p>
+
+<h2>8. Your Choices and Rights</h2>
+<p>The App can be used without signing in. You can adjust ad personalization, clear the App’s data, or uninstall the App at any time. For questions about personal information, including deletion of guest leaderboard records, contact us below.</p>
+
+<h2>9. Changes to This Policy</h2>
+<p>We will update this page and its “Last updated” date when this policy changes.</p>
+
+<h2>10. Contact and Privacy Officer</h2>
+<div class="contact"><ul>
+  <li>Developer (privacy officer): MewgicPixel</li>
+  <li>Phone: 010-2947-5602</li>
+  <li>Email: junstar508@gmail.com</li>
+</ul></div>
+</body>
+</html>
